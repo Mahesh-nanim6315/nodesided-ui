@@ -13,15 +13,15 @@ app.use(cookieParser()); // cookie parsing for all routes
 
 // CORS minimal for dev: allow client (adjust as needed)
 import cors from 'cors';
-import labRoutes from '../node-ui/routes/labRoutes.js';
-import medicalRecordRoutes from '../node-ui/routes/medicalRecord.js';
-import prescriptionRoutes from '../node-ui/routes/prescription.js';
-import patientRoutes from '../node-ui/routes/patient.js';
-import doctorRoutes from '../node-ui/routes/doctor.js';
-import appointmentRoutes from '../node-ui/routes/appointmentRoutes.js';
-import carePlanRoutes from "../node-ui/routes/carePlanRoutes.js";
-import formRoutes from "../node-ui/routes/formRoutes.js";
-import helpRoutes from "../node-ui/routes/helpRoutes.js";
+import labRoutes from '../nodesided-ui/routes/labRoutes.js';
+import medicalRecordRoutes from '../nodesided-ui/routes/medicalRecord.js';
+import prescriptionRoutes from '../nodesided-ui/routes/prescription.js';
+import patientRoutes from '../nodesided-ui/routes/patient.js';
+import doctorRoutes from '../nodesided-ui/routes/doctor.js';
+import appointmentRoutes from '../nodesided-ui/routes/appointmentRoutes.js';
+import carePlanRoutes from "../nodesided-ui/routes/carePlanRoutes.js";
+import formRoutes from "../nodesided-ui/routes/formRoutes.js";
+import helpRoutes from "../nodesided-ui/routes/helpRoutes.js";
 
 app.use(cors({
   origin: process.env.CLIENT_URL || 'http://localhost:3000',
@@ -38,7 +38,7 @@ setInterval(async () => {
 app.use('/api/auth', authRoutes);
 app.use('/api', labRoutes);
 app.use('/api', medicalRecordRoutes);
-app.use('/api',prescriptionRoutes);
+app.use('/api', prescriptionRoutes);
 app.use("/api", patientRoutes);
 app.use("/api", doctorRoutes);
 app.use("/api", appointmentRoutes);

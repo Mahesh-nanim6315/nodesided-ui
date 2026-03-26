@@ -1,6 +1,6 @@
 import express from "express";
 
-import { createPrescription, getPrescriptionById, getPrescriptions, updatePrescriptionStatus} from "../../node-ui/controllers/prescription.js";
+import { createPrescription, getPrescriptionById, getPrescriptions, updatePrescriptionStatus } from "../../nodesided-ui/controllers/prescription.js";
 
 const router = express.Router();
 
